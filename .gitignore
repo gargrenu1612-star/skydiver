@@ -1,0 +1,15 @@
+# Secrets — NEVER commit the API key
+.env
+
+# Python
+__pycache__/
+*.pyc
+.ruff_cache/
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
